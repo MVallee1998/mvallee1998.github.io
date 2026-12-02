@@ -87,6 +87,21 @@
 % \nopagebreak after a heading or year label keeps it with the next entry
 \renewcommand*{\cvpub}[1]{\leftskip 0.7cm\parindent -0.7cm\leavevmode\pubstyle{#1}}
 
+% Same as the class's cvhonors (Awards, Teaching, Service), but with a smaller left margin:
+% dates flush with the left margin (the class right-aligned them in a 1.7cm column), in a
+% column just wide enough for "2025--2026", followed by a fixed 0.25cm gap
+\renewenvironment{cvhonors}{%
+  \vspace{\acvSectionContentTopSkip}
+  \vspace{-2mm}
+  \begin{center}
+    \setlength\tabcolsep{0pt}
+    \setlength{\extrarowheight}{0pt}
+    \begin{tabular*}{\textwidth}{@{} L{1.6cm} @{\hspace{0.25cm}} L{\textwidth - 4.05cm} @{\extracolsep{\fill}} R{2cm} @{}}
+}{%
+    \end{tabular*}
+  \end{center}
+}
+
 % Header without the birth-date line (the class always prints the 3rd argument of \name on its own line)
 \usepackage{xpatch}
 \makeatletter
@@ -129,7 +144,7 @@
 % Print the footer with 3 arguments(<left>, <center>, <right>)
 % Leave any of these blank if they are not needed
 \makecvfooter
-  {November 2026}
+  {December 2026}
   {Mathieu Vallée ~~~·~~~ Curriculum Vitae}
   {\thepage}
 
@@ -145,11 +160,11 @@
 \input{cv/curr_position.tex}
 \input{cv/past_positions.tex}
 \input{cv/education.tex}
-\input{cv/teaching.tex} % placed here so that Publications starts on a fresh page
+\input{cv/honors.tex} % Awards; ends page 1, so that Publications starts on a fresh page
 %\input{cv/professional.tex} % now covered by Positions and Teaching
 \input{cv/publications.tex}
+\input{cv/teaching.tex}
 \input{cv/software.tex}
-%\input{cv/honors.tex}
 \input{cv/presentation.tex}
 %\input{cv/mentoring.tex}
 %\input{cv/research.tex} % merged into Education
