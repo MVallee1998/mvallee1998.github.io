@@ -92,6 +92,6 @@ My research is about the polyhedral objects behind integrality in optimization a
   - **Date defended:** 9 September 2025
   - **Institution:** [LIPN](https://lipn.univ-paris13.fr/) (Laboratoire d’Informatique de Paris Nord), [Université Sorbonne Paris Nord](https://www.univ-spn.fr/), France
   - **Advisors:** [Roland Grappe](https://www.lamsade.dauphine.fr/~rgrappe/index.html) and [Bruno Vallette](https://www.math.univ-paris13.fr/~vallette/)
-  - **Award:** [Prix solennel de thèse](https://www.sorbonne.fr/wp-content/uploads/Laureats-des-prix-Solennels-de-these-2026.pdf), Sciences “toutes spécialités”, Chancellerie des Universités de Paris, 2026
+  - **Award:** [Prix solennel de thèse](https://www.sorbonne.fr/prix-de-la-chancellerie-2026/), Sciences “toutes spécialités”, Chancellerie des Universités de Paris, 2026
   - **Topics:** combinatorial optimization, polyhedral geometry, toric geometry
   - **Manuscript:** [PDF](manuscrit_thèse.pdf)
