@@ -18,12 +18,15 @@ menu:
         - name: Papers
           url: papers/
           weight: 2
-        - name: Photography
-          url: photography/
+        - name: Code & Data
+          url: data/
           weight: 3
         - name: Courses
           url: courses/
-          weight: 2
+          weight: 4
+        - name: Photography
+          url: photography/
+          weight: 5
 
 params:
     description: "This website hosts Mathieu Vallée's research papers, course materials, data, curriculum vitae, and contact information."
@@ -66,6 +69,8 @@ params:
               url: research/
             - name: Papers
               url: papers/
+            - name: Code & Data
+              url: data/
             - name: Courses
               url: courses/
             - name: Photography
